@@ -1,3 +1,36 @@
+Version 2.7.0.0        -    KSP Version: 1.0
+- Recompiled for 1.0
+- Fixes for AppLauncher Changes
+- Updated .version file for correct path (Issue #62)
+- Updated Toolbar Icon code (Issue #60)
+
+Version 2.6.3.0        -    KSP Version: 0.90
+- Adjusted time remaining so it displays years correctly (Issue #56)
+- Reworked AppLauncher button to reduce chances of duplicate icons (Issue #54)
+- Added AVC version files (Issue #58)
+- Restructured ZIP (Issue #57)
+- Updated Framework files
+- Updated Toolbar wrapper
+
+Version 2.6.2.0        -    KSP Version: 0.90
+- Recompiled for 0.90 and fixed code changes
+
+Version 2.6.1.0        -    KSP Version: 0.25
+- Reattached References for 0.25
+- Added extra logging and null checks re AppLauncher
+- Added configurable setting for ReplaceStockAppTimeOut (default 20 secs) in case the stock app is taking too long to load
+
+Version 2.6.0.0        -    KSP Version: 0.25
+- Recompiled with 0.25 binaries
+- Widened ARP Window by 30 pix to fit wider numbers
+- Adjusted Hydrogen gas Icon (Issue #51)
+- Removed remaining spaceport reference (Issue #50)
+- Added option to display values in Tonnes, Kg or Liters (Issue #48)
+- tweaked Drag and Drop Textures (Issue #47)
+- Fixed remaining time calc issues (Issue #46)
+- Change VersionCheck.txt location to be github pages
+- Added TriggerTech Flags
+
 Version 2.5.1.0        -    KSP Version: 0.24.2
 - Fixed issue with toggle state of panel not sticking on scene change (Issue #43)
 - Merged pull request with smaller PNGs (Issue #44)
