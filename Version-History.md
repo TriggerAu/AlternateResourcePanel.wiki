@@ -1,3 +1,20 @@
+Version 2.7.2.0        -    KSP Version: 1.0.4
+- Adjusted AutoStaging to cater to Stages with no Engines in them (Issue #73)
+- Adjusted AutoStaging to Better detect initial staging event (Issue #64)
+- Adjusted Resource transfer to cater to career limitations (Issue #72)
+- Fixed issues with resource Density and display values (Issue #71 and #66)
+- Added Flow State buttons in part windows, same as stock (Issue #65)
+- Added Icons for USI Resources  (Issue #70)
+- Adjusted AutoStaging to cater to Stages with no Engines in them (Issue #73)
+- Fixed NRE on Load for winodw draw (Issue #61)
+
+Version 2.7.1.0        -    KSP Version: 1.0.2
+- Added 1.0.2 version
+- Added Ablator resource
+- Added new resources to default layout
+- changed version file to handle patches for CKAN
+- Fixed issue with resource config not allownig window drag for last 4 rows (Issue #68)
+
 Version 2.7.0.0        -    KSP Version: 1.0
 - Recompiled for 1.0
 - Fixes for AppLauncher Changes
